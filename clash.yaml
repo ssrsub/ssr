@@ -356,7 +356,9 @@ proxies:
     tls: true
     type: http
     udp: true
-  - alterId: "0"
+  - alpn:
+      - ""
+    alterId: "0"
     cipher: auto
     name: 🇺🇸 机场推荐:dafei.de 美国 12
     network: ws
@@ -368,8 +370,7 @@ proxies:
     udp: true
     uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
     ws-opts:
-      headers:
-        Host: guanwang.awsno.com
+      headers: {}
       path: /hls/cctv5phd.m3u8
     xudp: true
     packet-encoding: xudp
@@ -1375,27 +1376,8 @@ proxies:
     tls: true
     type: http
     udp: true
-  - alpn:
-      - ""
-    alterId: "0"
-    cipher: auto
-    name: 🇺🇸 机场推荐:dafei.de 美国 118
-    network: ws
-    port: 443
-    server: guanwang.awsno.com
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    ws-opts:
-      headers: {}
-      path: /hls/cctv5phd.m3u8
-    xudp: true
-    packet-encoding: xudp
-    servername: guanwang.awsno.com
   - client-fingerprint: random
-    name: 🇺🇸 机场推荐:dafei.de 美国 119
+    name: 🇺🇸 机场推荐:dafei.de 美国 118
     network: ws
     port: 443
     server: 144.34.171.49
@@ -1408,7 +1390,7 @@ proxies:
         Host: vpn.pokertool.site
       path: /ws-70a22f9c78d4cfa9
     servername: vpn.pokertool.site
-  - name: 🇺🇸 机场推荐:dafei.de 美国 120
+  - name: 🇺🇸 机场推荐:dafei.de 美国 119
     port: 443
     server: fan.226278.xyz
     sni: fan.226278.xyz
@@ -1417,7 +1399,7 @@ proxies:
     udp: true
   - alterId: "0"
     cipher: auto
-    name: 🇺🇸 机场推荐:dafei.de 美国 121
+    name: 🇺🇸 机场推荐:dafei.de 美国 120
     network: ws
     port: 443
     server: 172.64.145.93
@@ -1436,7 +1418,7 @@ proxies:
   - alterId: 0
     cipher: auto
     client-fingerprint: chrome
-    name: 🇺🇸 机场推荐:dafei.de 美国 122
+    name: 🇺🇸 机场推荐:dafei.de 美国 121
     network: ws
     port: 443
     server: 104.18.42.163
@@ -1452,7 +1434,7 @@ proxies:
   - alterId: 0
     cipher: auto
     client-fingerprint: chrome
-    name: 🇺🇸 机场推荐:dafei.de 美国 123
+    name: 🇺🇸 机场推荐:dafei.de 美国 122
     network: ws
     port: 443
     server: 188.114.99.137
@@ -1465,7 +1447,7 @@ proxies:
       path: /hls/cctv5phd.m3u8
     udp: true
     servername: guanwang.awsno.com
-  - name: 🇺🇸 机场推荐:dafei.de 美国 124
+  - name: 🇺🇸 机场推荐:dafei.de 美国 123
     password: ""
     port: 7070
     server: 20.83.154.79
@@ -1473,7 +1455,7 @@ proxies:
     type: socks5
     username: ""
     udp: true
-  - name: 🇺🇸 机场推荐:dafei.de 美国 125
+  - name: 🇺🇸 机场推荐:dafei.de 美国 124
     port: 44499
     server: 45.61.188.134
     type: socks5
@@ -1481,7 +1463,7 @@ proxies:
   - alpn:
       - http/1.1
     client-fingerprint: android
-    name: 🇺🇸 机场推荐:dafei.de 美国 126
+    name: 🇺🇸 机场推荐:dafei.de 美国 125
     network: xhttp
     port: 443
     server: qqqq.99944444.xyz
@@ -1497,7 +1479,7 @@ proxies:
   - alpn:
       - h2
     client-fingerprint: chrome
-    name: 🇺🇸 机场推荐:dafei.de 美国 127
+    name: 🇺🇸 机场推荐:dafei.de 美国 126
     network: xhttp
     port: 443
     server: ooo.000-3.kdns.fr
@@ -1510,7 +1492,7 @@ proxies:
       mode: auto
       path: /QXmGxE0L5EiNTZSLayF79ecS
     servername: ooo.000-3.kdns.fr
-  - name: 🇺🇸 机场推荐:dafei.de 美国 128
+  - name: 🇺🇸 机场推荐:dafei.de 美国 127
     port: 443
     server: 149.22.88.65
     skip-cert-verify: true
@@ -1520,10 +1502,28 @@ proxies:
     udp: true
   - alterId: 0
     cipher: auto
-    name: 🇺🇸 机场推荐:dafei.de 美国 129
+    name: 🇺🇸 机场推荐:dafei.de 美国 128
     network: ws
     port: 443
     server: 199.181.197.1
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    ws-opts:
+      headers:
+        Host: guanwang.awsno.com
+      path: /hls/cctv5phd.m3u8
+    xudp: true
+    packet-encoding: xudp
+    servername: guanwang.awsno.com
+  - alterId: "0"
+    cipher: auto
+    name: 🇺🇸 机场推荐:dafei.de 美国 129
+    network: ws
+    port: 443
+    server: guanwang.awsno.com
     skip-cert-verify: false
     tls: true
     type: vmess
