@@ -2389,7 +2389,7 @@
     {
       "tag": "🇺🇸 机场推荐:dafei.de 美国 12",
       "type": "vmess",
-      "server": "guanwang.awsno.com",
+      "server": "172.67.190.164",
       "server_port": 443,
       "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
       "security": "auto",
@@ -3634,15 +3634,14 @@
       "tls": {
         "enabled": true,
         "server_name": "guanwang.awsno.com",
-        "insecure": false,
-        "alpn": [
-          ""
-        ]
+        "insecure": false
       },
       "packet_encoding": "xudp",
       "transport": {
         "type": "ws",
-        "headers": {},
+        "headers": {
+          "Host": "guanwang.awsno.com"
+        },
         "path": "/hls/cctv5phd.m3u8"
       }
     },
