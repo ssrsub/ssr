@@ -428,7 +428,7 @@ proxies:
     name: 🇺🇸 机场推荐:dafei.de 美国 12
     network: ws
     port: 443
-    server: guanwang.awsno.com
+    server: 172.67.190.164
     skip-cert-verify: false
     tls: true
     type: vmess
@@ -1366,9 +1366,7 @@ proxies:
     tls: true
     type: http
     udp: true
-  - alpn:
-      - ""
-    alterId: "0"
+  - alterId: "0"
     cipher: auto
     name: 🇺🇸 机场推荐:dafei.de 美国 110
     network: ws
@@ -1380,7 +1378,8 @@ proxies:
     udp: true
     uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
     ws-opts:
-      headers: {}
+      headers:
+        Host: guanwang.awsno.com
       path: /hls/cctv5phd.m3u8
     xudp: true
     packet-encoding: xudp
@@ -1407,23 +1406,20 @@ proxies:
       path: /hls/cctv5phd.m3u8
     udp: true
     servername: guanwang.awsno.com
-  - alterId: "0"
+  - alterId: 0
     cipher: auto
     name: 🇺🇸 机场推荐:dafei.de 美国 113
     network: ws
     port: 443
-    server: 104.18.42.163
-    skip-cert-verify: false
+    server: www.shopify.com
     tls: true
     type: vmess
-    udp: true
     uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
     ws-opts:
       headers:
         Host: guanwang.awsno.com
       path: /hls/cctv5phd.m3u8
-    xudp: true
-    packet-encoding: xudp
+    udp: true
     servername: guanwang.awsno.com
   - name: 🇺🇸 机场推荐:dafei.de 美国 114
     port: 44499
@@ -1574,16 +1570,26 @@ proxies:
     udp: true
     network: tcp
   - name: 🇺🇸 机场推荐:dafei.de 美国 126
-    password: lloe5qsu194c
+    password: vrplcn1125fs
     port: 44445
     server: brd.superproxy.io
     skip-cert-verify: true
     tls: true
     type: http
-    username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-91.108.216.151
+    username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-178.171.8.192
     udp: true
     sni: brd.superproxy.io
   - name: 🇺🇸 机场推荐:dafei.de 美国 127
+    password: 7nps29zz4w79
+    port: 44445
+    server: brd.superproxy.io
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-31.105.156.247
+    udp: true
+    sni: brd.superproxy.io
+  - name: 🇺🇸 机场推荐:dafei.de 美国 128
     password: bpgraj9z921o
     port: 44445
     server: brd.superproxy.io
@@ -1591,6 +1597,16 @@ proxies:
     tls: true
     type: http
     username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-158.46.209.214
+    udp: true
+    sni: brd.superproxy.io
+  - name: 🇺🇸 机场推荐:dafei.de 美国 129
+    password: lloe5qsu194c
+    port: 44445
+    server: brd.superproxy.io
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: brd-customer-hl_e5e77144-zone-isp_proxy1-ip-91.108.216.151
     udp: true
     sni: brd.superproxy.io
   - name: 🇳🇱 机场推荐:dafei.de 荷兰 01
@@ -1886,16 +1902,20 @@ proxies:
     x-toolall-mihomo: true
     udp: true
     servername: 5d0319t.nl7.h1clayd.click
-  - flow: xtls-rprx-vision
+  - alpn:
+      - h2
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
     name: 🇳🇱 机场推荐:dafei.de 荷兰 30
+    network: tcp
     port: 8443
     server: nl.alpheratzz.org
-    skip-cert-verify: false
     tls: true
     type: vless
     udp: true
     uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-    network: tcp
+    xudp: true
+    packet-encoding: xudp
     servername: api-v1-6b10251e.vmagnum.win
   - client-fingerprint: chrome
     flow: xtls-rprx-vision
